@@ -1,4 +1,315 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "P3rf3ctr00t 2025",
+          "path": "competitions/p3rf3ctr00t/2025",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "blockchain",
+                  "id": "p3rf3ctr00t-2025-main-blockchain-001",
+                  "name": "Bytecode_Vault",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/blockchain/001-bytecode-vault",
+                  "slug": "001-bytecode-vault"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "p3rf3ctr00t-2025-main-blockchain-002",
+                  "name": "Deployment_Detective",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/blockchain/002-deployment-detective",
+                  "slug": "002-deployment-detective"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "p3rf3ctr00t-2025-main-blockchain-003",
+                  "name": "Echoes_in_the_Curve",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/blockchain/003-echoes-in-the-curve",
+                  "slug": "003-echoes-in-the-curve"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "p3rf3ctr00t-2025-main-blockchain-004",
+                  "name": "Ghost_in_the_Block",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/blockchain/004-ghost-in-the-block",
+                  "slug": "004-ghost-in-the-block"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "p3rf3ctr00t-2025-main-blockchain-005",
+                  "name": "Smart_Bid",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/blockchain/005-smart-bid",
+                  "slug": "005-smart-bid"
+                },
+                {
+                  "category": "cloud",
+                  "id": "p3rf3ctr00t-2025-main-cloud-001",
+                  "name": "RainClouds",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/cloud/001-rainclouds",
+                  "slug": "001-rainclouds"
+                },
+                {
+                  "category": "crypto",
+                  "id": "p3rf3ctr00t-2025-main-crypto-001",
+                  "name": "Inspiration",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/crypto/001-inspiration",
+                  "slug": "001-inspiration"
+                },
+                {
+                  "category": "crypto",
+                  "id": "p3rf3ctr00t-2025-main-crypto-002",
+                  "name": "Numbers_Dont_Lie",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/crypto/002-numbers-dont-lie",
+                  "slug": "002-numbers-dont-lie"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-001",
+                  "name": "BeepCode",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/001-beepcode",
+                  "slug": "001-beepcode"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-002",
+                  "name": "No_See_Code",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/002-no-see-code",
+                  "slug": "002-no-see-code"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-003",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_1",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/003-operation-zipline-echoes-of-the-compromised-1",
+                  "slug": "003-operation-zipline-echoes-of-the-compromised-1"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-004",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_10",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/004-operation-zipline-echoes-of-the-compromised-10",
+                  "slug": "004-operation-zipline-echoes-of-the-compromised-10"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-005",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_11",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/005-operation-zipline-echoes-of-the-compromised-11",
+                  "slug": "005-operation-zipline-echoes-of-the-compromised-11"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-006",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_12",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/006-operation-zipline-echoes-of-the-compromised-12",
+                  "slug": "006-operation-zipline-echoes-of-the-compromised-12"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-007",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_13",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/007-operation-zipline-echoes-of-the-compromised-13",
+                  "slug": "007-operation-zipline-echoes-of-the-compromised-13"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-008",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_14",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/008-operation-zipline-echoes-of-the-compromised-14",
+                  "slug": "008-operation-zipline-echoes-of-the-compromised-14"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-009",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_2",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/009-operation-zipline-echoes-of-the-compromised-2",
+                  "slug": "009-operation-zipline-echoes-of-the-compromised-2"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-010",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_3",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/010-operation-zipline-echoes-of-the-compromised-3",
+                  "slug": "010-operation-zipline-echoes-of-the-compromised-3"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-011",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_4",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/011-operation-zipline-echoes-of-the-compromised-4",
+                  "slug": "011-operation-zipline-echoes-of-the-compromised-4"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-012",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_5",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/012-operation-zipline-echoes-of-the-compromised-5",
+                  "slug": "012-operation-zipline-echoes-of-the-compromised-5"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-013",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_6",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/013-operation-zipline-echoes-of-the-compromised-6",
+                  "slug": "013-operation-zipline-echoes-of-the-compromised-6"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-014",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_7",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/014-operation-zipline-echoes-of-the-compromised-7",
+                  "slug": "014-operation-zipline-echoes-of-the-compromised-7"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-015",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_8",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/015-operation-zipline-echoes-of-the-compromised-8",
+                  "slug": "015-operation-zipline-echoes-of-the-compromised-8"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-016",
+                  "name": "Operation_Zipline_Echoes_of_the_compromised_9",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/016-operation-zipline-echoes-of-the-compromised-9",
+                  "slug": "016-operation-zipline-echoes-of-the-compromised-9"
+                },
+                {
+                  "category": "forensics",
+                  "id": "p3rf3ctr00t-2025-main-forensics-017",
+                  "name": "Packet_Whisperer",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/forensics/017-packet-whisperer",
+                  "slug": "017-packet-whisperer"
+                },
+                {
+                  "category": "malware",
+                  "id": "p3rf3ctr00t-2025-main-malware-001",
+                  "name": "0p3r4t10n_g0gg1ns",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/malware/001-0p3r4t10n-g0gg1ns",
+                  "slug": "001-0p3r4t10n-g0gg1ns"
+                },
+                {
+                  "category": "malware",
+                  "id": "p3rf3ctr00t-2025-main-malware-002",
+                  "name": "CashNight1403_1",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/malware/002-cashnight1403-1",
+                  "slug": "002-cashnight1403-1"
+                },
+                {
+                  "category": "misc",
+                  "id": "p3rf3ctr00t-2025-main-misc-001",
+                  "name": "Nidavellir",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/misc/001-nidavellir",
+                  "slug": "001-nidavellir"
+                },
+                {
+                  "category": "mobile",
+                  "id": "p3rf3ctr00t-2025-main-mobile-001",
+                  "name": "BiFrost",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/mobile/001-bifrost",
+                  "slug": "001-bifrost"
+                },
+                {
+                  "category": "mobile",
+                  "id": "p3rf3ctr00t-2025-main-mobile-002",
+                  "name": "Days_Gone",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/mobile/002-days-gone",
+                  "slug": "002-days-gone"
+                },
+                {
+                  "category": "mobile",
+                  "id": "p3rf3ctr00t-2025-main-mobile-003",
+                  "name": "Knight",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/mobile/003-knight",
+                  "slug": "003-knight"
+                },
+                {
+                  "category": "mobile",
+                  "id": "p3rf3ctr00t-2025-main-mobile-004",
+                  "name": "Mad_Max",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/mobile/004-mad-max",
+                  "slug": "004-mad-max"
+                },
+                {
+                  "category": "pwn",
+                  "id": "p3rf3ctr00t-2025-main-pwn-001",
+                  "name": "Heap_Heap_Hooray",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/pwn/001-heap-heap-hooray",
+                  "slug": "001-heap-heap-hooray"
+                },
+                {
+                  "category": "pwn",
+                  "id": "p3rf3ctr00t-2025-main-pwn-002",
+                  "name": "Heap_Heap_Hooray_2",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/pwn/002-heap-heap-hooray-2",
+                  "slug": "002-heap-heap-hooray-2"
+                },
+                {
+                  "category": "pwn",
+                  "id": "p3rf3ctr00t-2025-main-pwn-003",
+                  "name": "Shellcode",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/pwn/003-shellcode",
+                  "slug": "003-shellcode"
+                },
+                {
+                  "category": "pwn",
+                  "id": "p3rf3ctr00t-2025-main-pwn-004",
+                  "name": "The_Forbidden_Fruit",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/pwn/004-the-forbidden-fruit",
+                  "slug": "004-the-forbidden-fruit"
+                },
+                {
+                  "category": "pwn",
+                  "id": "p3rf3ctr00t-2025-main-pwn-005",
+                  "name": "vfs1",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/pwn/005-vfs1",
+                  "slug": "005-vfs1"
+                },
+                {
+                  "category": "rev",
+                  "id": "p3rf3ctr00t-2025-main-rev-001",
+                  "name": "PerfectUser",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/rev/001-perfectuser",
+                  "slug": "001-perfectuser"
+                },
+                {
+                  "category": "rev",
+                  "id": "p3rf3ctr00t-2025-main-rev-002",
+                  "name": "Time_portal",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/rev/002-time-portal",
+                  "slug": "002-time-portal"
+                },
+                {
+                  "category": "web",
+                  "id": "p3rf3ctr00t-2025-main-web-001",
+                  "name": "RTFM",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/web/001-rtfm",
+                  "slug": "001-rtfm"
+                },
+                {
+                  "category": "web",
+                  "id": "p3rf3ctr00t-2025-main-web-002",
+                  "name": "r00tch4t",
+                  "path": "competitions/p3rf3ctr00t/2025/rounds/main/web/002-r00tch4t",
+                  "slug": "002-r00tch4t"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/p3rf3ctr00t/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "p3rf3ctr00t",
+      "name": "P3rf3ctr00t",
+      "path": "competitions/p3rf3ctr00t"
+    }
+  ],
   "schema_version": "1.0"
 }
